@@ -2,17 +2,20 @@
 
 | Repository | Workflow | Status | Last Run |
 |------------|----------|--------|----------|
-| c2ds-bootstrap | Pipeline (Build → Test → Deploy) | ✅ Passed | 2026-11-29 01:06 |
-| c2ds-api | Deploy SAM App | ✅ Passed | 2026-06-02 12:38 |
-| c2ds-lambdas | Pipeline (Safety → Deploy) | ✅ Passed | 2026-06-16 13:44 |
-| c2ds-cognator | pipeline | ✅ Passed | 2026-06-15 01:33 |
+| c2ds-efuse | issue-first | ❌ Failed | 2026-12-09 17:09 |
+| c2ds-bootstrap | issue-first | ❌ Failed | 2026-12-09 17:09 |
+| c2ds-api | Deploy SAM App | ❌ Failed | 2026-12-09 17:09 |
+| c2ds-lambdas | issue-first | ❌ Failed | 2026-12-09 17:09 |
+| c2ds-cognator | issue-first | ❌ Failed | 2026-12-09 17:09 |
 | c2ds-brood | Pipeline | ✅ Passed | 2026-11-29 01:07 |
-| c2ds-app-common | Pipeline | ✅ Passed | 2026-07-31 15:11 |
-| .github | Aggregate Workflow Statuses | ⏳ Running | 2026-12-09 17:02 |
-| c2ds-portal | e2e | ✅ Passed | 2026-06-12 20:58 |
-| c2ds-docs-website | Deploy to S3 | ✅ Passed | 2026-05-15 16:44 |
-| c2ds-platform-cdk | CI | ✅ Passed | 2026-05-22 09:06 |
-| c2ds-crash-interpreter | Deploy crash-decoder | ✅ Passed | 2026-05-24 17:02 |
-| c2ds-wifi-controller-pcb | Fab Gate | ❌ Failed | 2026-07-28 14:48 |
+| c2ds-app-common | issue-first | ❌ Failed | 2026-12-09 17:08 |
+| .github | Aggregate Workflow Statuses | ⏳ Running | 2026-12-09 18:03 |
+| c2ds-portal | CI | ✅ Passed | 2026-12-09 17:09 |
+| c2ds-cloudformation | issue-first | ❌ Failed | 2026-12-09 17:09 |
+| c2ds-governance | issue-first | ❌ Failed | 2026-12-09 17:08 |
+| c2ds-docs-website | issue-first | ❌ Failed | 2026-12-09 17:09 |
+| c2ds-platform-cdk | issue-first | ❌ Failed | 2026-12-09 17:09 |
+| c2ds-crash-interpreter | Deploy crash-decoder | ❌ Failed | 2026-12-09 17:08 |
+| c2ds-wifi-controller-pcb | issue-first | ❌ Failed | 2026-12-09 17:09 |
 
-Updated: 2026-12-09 17:03:37 UTC
+Updated: 2026-12-09 18:03:46 UTC
