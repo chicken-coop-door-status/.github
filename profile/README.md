@@ -14,7 +14,7 @@ CI status across organization repositories (updated by the [pipeline](.github/wo
 | c2ds-cognator | issue-first | ❌ Failed | 2026-12-09 17:09 |
 | c2ds-brood | Pipeline | ✅ Passed | 2026-11-29 01:07 |
 | c2ds-app-common | issue-first | ❌ Failed | 2026-12-09 17:08 |
-| .github | Aggregate Workflow Statuses | ⏳ Running | 2026-12-09 23:03 |
+| .github | Aggregate Workflow Statuses | ⏳ Running | 2026-12-10 00:08 |
 | c2ds-portal | CI | ✅ Passed | 2026-12-09 17:09 |
 | c2ds-cloudformation | issue-first | ❌ Failed | 2026-12-09 17:09 |
 | c2ds-governance | issue-first | ❌ Failed | 2026-12-09 17:08 |
@@ -22,5 +22,5 @@ CI status across organization repositories (updated by the [pipeline](.github/wo
 | c2ds-platform-cdk | issue-first | ❌ Failed | 2026-12-09 17:09 |
 | c2ds-crash-interpreter | Deploy crash-decoder | ❌ Failed | 2026-12-09 17:08 |
 | c2ds-wifi-controller-pcb | issue-first | ❌ Failed | 2026-12-09 17:09 |
-Updated: 2026-12-09 23:03:59 UTC ([build](https://github.com/chicken-coop-door-status/.github/actions/runs/48426594917))
+Updated: 2026-12-10 00:09:28 UTC ([build](https://github.com/chicken-coop-door-status/.github/actions/runs/48437028102))
 <!-- /WORKFLOW_STATUS_TABLE -->
